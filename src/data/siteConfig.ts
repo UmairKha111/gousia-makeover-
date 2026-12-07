@@ -53,7 +53,7 @@ export const siteConfig = {
       'Based in Vijayawada, Gousia travels directly to your venue across Vijayawada, Guntur, Ongole, Eluru, Hyderabad, Vuyyuru, Khammam, Ibrahimpatnam, and Gudivada for weddings and private bookings.',
     ],
     // Replace with Gousia's actual portrait and studio photographs when ready
-    portraitImage: '/src/assets/images/artist_studio_portrait_1795083834165.jpg',
+    portraitImage: '/src/assets/images/Two Women in Colorful Saris.png',
     portraitAlt: 'Portrait of Gousia, Bridal & Natural Makeup Artist in Vijayawada',
     portraitPlaceholderLabel: 'Artist Portrait · Gousia',
     studioImage: '/src/assets/images/Two Women in Colorful Saris.png',
