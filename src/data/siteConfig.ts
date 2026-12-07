@@ -56,7 +56,7 @@ export const siteConfig = {
     portraitImage: '/src/assets/images/artist_studio_portrait_1795083834165.jpg',
     portraitAlt: 'Portrait of Gousia, Bridal & Natural Makeup Artist in Vijayawada',
     portraitPlaceholderLabel: 'Artist Portrait · Gousia',
-    studioImage: '/src/assets/images/makeup_artistry_tools_1795083834050.jpg',
+    studioImage: '/src/assets/images/Two Women in Colorful Saris.png',
     studioPlaceholderLabel: 'Artistry in Detail · Makeup & Hairstyling Session',
   },
   whyChoose: [
